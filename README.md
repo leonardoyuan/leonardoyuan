@@ -1,5 +1,3 @@
-# Olá, eu sou o Leonardo 👋
-
 **Desenvolvedor Back-end Java | Spring Boot | Microsserviços**
 
 Há 3 anos desenvolvo microsserviços em Java, com foco em sistemas que continuam funcionando quando algo falha.
