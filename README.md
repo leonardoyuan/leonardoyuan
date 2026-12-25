@@ -18,12 +18,17 @@ Há 3 anos desenvolvo microsserviços em Java, com foco em sistemas que continua
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
 
 ## Projetos
 
 ### [API de Venda Relâmpago](https://github.com/leonardoyuan/api-venda-relampago)
 
 Controle de estoque que não vende mais do que tem, mesmo com várias compras ao mesmo tempo. Inclui teste automatizado de concorrência.
+
+### [API de Assinaturas](https://github.com/leonardoyuan/api-assinaturas)
+
+Assinaturas mensais com pagamento pelo Stripe, em modo de teste. O status continua certo mesmo se os avisos do Stripe chegarem repetidos ou fora de ordem.
 
 ### [API de Triagem de Atendimento](https://github.com/leonardoyuan/api-triagem-atendimento)
 
